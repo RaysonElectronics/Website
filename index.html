@@ -4,13 +4,47 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rayson Electronics Ltd | Circuit Card &amp; PCB Design Consultancy, UK</title>
-<meta name="description" content="Independent circuit card design for high-reliability hardware: analogue, mixed-signal and high-speed digital, design reviews and obsolescence. UK-wide.">
+<meta name="description" content="Circuit card design for defence and aerospace programmes. We work to your process from day one, with the paperwork to prove it. UK-wide.">
+<link rel="canonical" href="https://raysonelectronics.co.uk/">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="stylesheet" href="fonts/fonts.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Rayson Electronics Ltd">
+<meta property="og:title" content="We work to your process from day one, with the paperwork to prove it.">
+<meta property="og:description" content="Analogue, mixed-signal and high-speed digital circuit card design for defence, aerospace and other safety-critical programmes. UK-wide.">
+<meta property="og:url" content="https://raysonelectronics.co.uk/">
+<meta property="og:image" content="https://raysonelectronics.co.uk/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"Rayson Electronics Ltd","url":"https://raysonelectronics.co.uk/","logo":"https://raysonelectronics.co.uk/favicon.svg","email":"info@raysonelectronics.co.uk","telephone":"+44 7950 730154","vatID":"GB534802889","address":{"@type":"PostalAddress","streetAddress":"Pandle House, 70 Grange Road East","addressLocality":"Wirral","postalCode":"CH41 5FE","addressCountry":"GB"},"areaServed":"GB","sameAs":["https://www.linkedin.com/company/rayson-electronics-ltd/"]}
+</script>
 <style>
 html{scroll-behavior:smooth}
-body{margin:0;background:#F5F7FA}
+body{margin:0;background:#F5F7FA;font-family:'Inter',sans-serif;color:#1F2328}
 a{color:#0E7C86}a:hover{color:#0B1F3A}
+.wrap{max-width:1200px;margin:0 auto;padding-left:24px;padding-right:24px;box-sizing:border-box}
+h2{margin:0;font-size:clamp(30px,4vw,40px);font-weight:800;color:#0B1F3A;letter-spacing:-0.01em;line-height:1.1}
+.lead{margin:0;font-size:18px;line-height:1.6;color:#33404F}
+.card{background:#FFFFFF;border:1px solid #DDE3EA;border-radius:12px;padding:26px;display:flex;flex-direction:column;gap:10px}
+.card h3{margin:0;font-size:19px;font-weight:700;color:#0B1F3A}
+.card p{margin:0;font-size:16px;line-height:1.6;color:#4A5666}
+.svc{border:1px solid #DDE3EA;border-radius:12px;padding:22px;display:flex;flex-direction:column;gap:8px;background:#F9FBFC}
+.svc h3{margin:0;font-size:17px;font-weight:700;color:#0B1F3A}
+.svc p{margin:0;font-size:15px;line-height:1.55;color:#4A5666}
+.row{display:grid;grid-template-columns:minmax(0,0.9fr) minmax(0,1.3fr);gap:12px;padding:12px 0;border-bottom:1px solid #E5EAF0}
+.row:last-child{border-bottom:0}
+.row span:first-child{color:#4A5666}
+.row span:last-child{font-weight:600;color:#0B1F3A}
+.gate{background:#0B1F3A;color:#FFFFFF;border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:8px}
+.gate b{font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:500;color:#3DD6B0}
+.gate strong{font-size:17px}
+.gate span{font-size:14px;line-height:1.5;color:#C9D6E4}
+.chip{border:1px solid #C9D3DE;border-radius:999px;padding:8px 14px;background:#FFFFFF}
+.field{display:flex;flex-direction:column;gap:6px}
+.field label{font-size:14px;font-weight:600;color:#0B1F3A}
+.field input,.field textarea{font:inherit;font-size:16px;padding:12px 14px;border:1px solid #B8C3CF;border-radius:8px}
 .form-status{margin:0;font-size:15px;line-height:1.5}
 .form-status.ok{color:#0E7C86}
 .form-status.err{color:#B42318}
@@ -18,20 +52,16 @@ button[disabled]{opacity:.6;cursor:wait}
 </style>
 </head>
 <body>
-<div style="font-family: 'Inter', sans-serif; color: #1F2328; background: #F5F7FA; min-width: 0">
 
 <header style="background: #FFFFFF; border-bottom: 1px solid #DDE3EA">
-<div style="max-width: 1200px; margin: 0 auto; padding: 16px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<div class="wrap" style="padding-top: 16px; padding-bottom: 16px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
 <a href="#top" aria-label="Rayson Electronics home" style="display: flex; align-items: center; gap: 12px; text-decoration: none">
 <svg width="44" height="44" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0B1F3A"></rect><path d="M20 52 V14 H37 L45 22 V26 L39 32 H20 M30 32 L42 44 V50" fill="none" stroke="#3DD6B0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"></path><circle cx="20" cy="14" r="5.5" fill="#FFFFFF"></circle><circle cx="20" cy="14" r="2.2" fill="#0B1F3A"></circle><circle cx="42" cy="50" r="5.5" fill="#FFFFFF"></circle><circle cx="42" cy="50" r="2.2" fill="#0B1F3A"></circle></svg>
-<span style="display: flex; flex-direction: column; gap: 3px">
-<span style="font-size: 22px; font-weight: 800; letter-spacing: 0.06em; line-height: 1; color: #0B1F3A">RAYSON</span>
-<span style="font-size: 9px; font-weight: 600; letter-spacing: 0.5em; line-height: 1; color: #0E7C86">ELECTRONICS</span>
-</span>
+<span style="display: flex; flex-direction: column; gap: 3px"><span style="font-size: 22px; font-weight: 800; letter-spacing: 0.06em; line-height: 1; color: #0B1F3A">RAYSON</span><span style="font-size: 9px; font-weight: 600; letter-spacing: 0.5em; line-height: 1; color: #0E7C86">ELECTRONICS</span></span>
 </a>
-<nav aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px; font-size: 15px; font-weight: 500">
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 26px; font-size: 15px; font-weight: 500">
 <a href="#services" style="color: #33404F; text-decoration: none; padding: 12px 0">Services</a>
-<a href="#why" style="color: #33404F; text-decoration: none; padding: 12px 0">Why Rayson</a>
+<a href="#how" style="color: #33404F; text-decoration: none; padding: 12px 0">How we work</a>
 <a href="#about" style="color: #33404F; text-decoration: none; padding: 12px 0">About</a>
 <a href="#contact" style="background: #0B1F3A; color: #FFFFFF; text-decoration: none; padding: 12px 20px; border-radius: 8px; font-weight: 600">Discuss a project</a>
 </nav>
@@ -39,174 +69,147 @@ button[disabled]{opacity:.6;cursor:wait}
 </header>
 
 <main>
-<section id="top" style="background: #0B1F3A; color: #FFFFFF; position: relative; overflow: hidden">
-<svg width="560" height="520" viewBox="0 0 560 520" aria-hidden="true" style="position: absolute; right: -40px; top: 0; opacity: 0.16">
-<path d="M40 520 V300 L120 220 H300 L360 160 V0 M180 520 V380 L240 320 H440 L520 240 V60 M300 520 V460 L340 420 H560 M460 0 V120 L400 180 H200" fill="none" stroke="#3DD6B0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"></path>
-<circle cx="120" cy="220" r="12" fill="#3DD6B0"></circle><circle cx="360" cy="160" r="12" fill="#3DD6B0"></circle><circle cx="240" cy="320" r="12" fill="#3DD6B0"></circle><circle cx="520" cy="240" r="12" fill="#3DD6B0"></circle><circle cx="340" cy="420" r="12" fill="#3DD6B0"></circle><circle cx="200" cy="180" r="12" fill="#3DD6B0"></circle>
-</svg>
-<div style="max-width: 1200px; margin: 0 auto; padding: 112px 24px 120px; position: relative; display: flex; flex-direction: column; gap: 28px">
-<div style="font-family: 'IBM Plex Mono', monospace; font-size: 14px; letter-spacing: 0.08em; color: #3DD6B0">INDEPENDENT ELECTRONICS DESIGN CONSULTANCY</div>
-<h1 style="margin: 0; font-size: clamp(40px, 6vw, 68px); font-weight: 800; line-height: 1.05; letter-spacing: -0.02em; max-width: 820px">Circuit cards analysed on paper before they reach the bench.</h1>
-<p style="margin: 0; font-size: 20px; line-height: 1.55; color: #C9D6E4; max-width: 680px">Analogue, mixed-signal and high-speed digital board design for safety- and mission-critical programmes, to a documented process aligned with DO-254. Aerospace-grade rigour for any sector.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 14px; margin-top: 8px">
+<section id="top" style="background: #0B1F3A; color: #FFFFFF">
+<div class="wrap" style="padding-top: 88px; padding-bottom: 96px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 26px">
+<div style="font-family: 'IBM Plex Mono', monospace; font-size: 14px; letter-spacing: 0.08em; color: #3DD6B0">CIRCUIT CARD DESIGN FOR DEFENCE AND AEROSPACE PROGRAMMES</div>
+<h1 style="margin: 0; font-size: clamp(36px, 4.4vw, 54px); font-weight: 800; line-height: 1.05; letter-spacing: -0.02em">We work to your process from day one, with the paperwork to prove it.</h1>
+<p style="margin: 0; font-size: 19px; line-height: 1.55; color: #C9D6E4; max-width: 620px">Analogue, mixed-signal and high-speed digital circuit cards, analysed on paper before they reach the bench. Built for teams who run Tier 1 gated lifecycles and need a supplier who already speaks them.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px; margin-top: 6px">
 <a href="#contact" style="background: #3DD6B0; color: #0B1F3A; text-decoration: none; font-weight: 700; font-size: 16px; padding: 16px 26px; border-radius: 8px">Discuss a project</a>
 <a href="#services" style="border: 1.5px solid #5D7493; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 16px; padding: 15px 24px; border-radius: 8px">See services</a>
 </div>
 </div>
+<figure aria-label="Rayson Electronics described as a component datasheet" style="flex: 1 1 420px; min-width: 0; margin: 0; background: #FFFFFF; color: #1F2328; border-radius: 14px; overflow: hidden; box-shadow: 0 24px 60px rgba(0,0,0,0.35)">
+<div style="background: #13294A; color: #FFFFFF; padding: 16px 22px; display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap">
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 15px; font-weight: 500">RAYSON-ENG · Engineering partner</span>
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #9FB3CC">Datasheet Rev A</span>
+</div>
+<div style="padding: 6px 22px 8px; font-size: 14px">
+<div class="row"><span>Process interface</span><span>Tier 1 gated lifecycle, DO-254 aligned</span></div>
+<div class="row"><span>Evidence output</span><span>Gate review records, worst-case analysis, de-rating workbooks, configuration index</span></div>
+<div class="row"><span>Security rating</span><span>SC-cleared, OFFICIAL-SENSITIVE handling</span></div>
+<div class="row"><span>Standards</span><span>DO-160, MIL-STD-461/810, IPC-A-610 Class 3</span></div>
+<div class="row"><span>Toolchain</span><span>Zuken, Altium, KiCad</span></div>
+<div class="row"><span>Onboarding overhead</span><span style="color: #0E7C86">Negligible (typ.)</span></div>
+<div class="row"><span>Operating range</span><span>UK-wide: on-site, hybrid or remote</span></div>
+</div>
+<figcaption style="background: #E7F3F4; padding: 12px 22px; font-size: 13px; color: #33404F">Pin-compatible with your programme. No adapter board required.</figcaption>
+</figure>
+</div>
 </section>
 
 <section aria-label="Key facts" style="background: #FFFFFF; border-bottom: 1px solid #DDE3EA">
-<div style="max-width: 1200px; margin: 0 auto; padding: 36px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px">
-<div style="display: flex; flex-direction: column; gap: 4px"><div style="font-size: 26px; font-weight: 800; color: #0B1F3A">10+ years</div><div style="font-size: 15px; color: #4A5666">high-reliability hardware</div></div>
-<div style="display: flex; flex-direction: column; gap: 4px"><div style="font-size: 26px; font-weight: 800; color: #0B1F3A">Schematic-first</div><div style="font-size: 15px; color: #4A5666">aiming to find issues early</div></div>
-<div style="display: flex; flex-direction: column; gap: 4px"><div style="font-size: 26px; font-weight: 800; color: #0B1F3A">DO-254 · MIL-STD</div><div style="font-size: 15px; color: #4A5666">standards-led design</div></div>
-<div style="display: flex; flex-direction: column; gap: 4px"><div style="font-size: 26px; font-weight: 800; color: #0B1F3A">UK-wide</div><div style="font-size: 15px; color: #4A5666">on-site, hybrid or remote</div></div>
+<div class="wrap" style="padding-top: 32px; padding-bottom: 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px">
+<div><div style="font-size: 24px; font-weight: 800; color: #0B1F3A">10+ years</div><div style="font-size: 15px; color: #4A5666">Tier 1 defence and aerospace hardware</div></div>
+<div><div style="font-size: 24px; font-weight: 800; color: #0B1F3A">SC-cleared</div><div style="font-size: 15px; color: #4A5666">lead engineer</div></div>
+<div><div style="font-size: 24px; font-weight: 800; color: #0B1F3A">Written process</div><div style="font-size: 15px; color: #4A5666">five review gates, DO-254 aligned</div></div>
+<div><div style="font-size: 24px; font-weight: 800; color: #0B1F3A">UK-wide</div><div style="font-size: 15px; color: #4A5666">on-site, hybrid or remote</div></div>
 </div>
 </section>
 
-<section id="services" style="max-width: 1200px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 40px">
-<div style="display: flex; flex-direction: column; gap: 12px; max-width: 700px">
-<div style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: 0.08em; color: #0E7C86">SERVICES</div>
-<h2 style="margin: 0; font-size: 40px; font-weight: 800; color: #0B1F3A; letter-spacing: -0.01em">From schematic to qualified hardware</h2>
+<section id="why">
+<div class="wrap" style="padding-top: 88px; padding-bottom: 88px; display: flex; flex-direction: column; gap: 36px">
+<div style="display: flex; flex-direction: column; gap: 14px; max-width: 760px">
+<h2>A pin-compatible drop-in for your programme</h2>
+<p class="lead">Most suppliers need onboarding before they are useful. We already work the way a prime works: gated reviews, configuration control and DO-254 style evidence. Our deliverables arrive in a form your reviewers already recognise.</p>
 </div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 20px">
-<article style="background: #FFFFFF; border: 1px solid #DDE3EA; border-radius: 12px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
-<svg width="36" height="36" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#0E7C86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12c2-6 4-6 6 0s4 6 6 0"></path><path d="M14 12V6h4v12h4"></path></svg>
-<h3 style="margin: 0; font-size: 20px; font-weight: 700; color: #0B1F3A">Mixed-signal design</h3>
-<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A5666">Converter front ends, signal conditioning, precision references and clocking, with grounding and partitioning that keep noise where it belongs.</p>
-</article>
-<article style="background: #FFFFFF; border: 1px solid #DDE3EA; border-radius: 12px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
-<svg width="36" height="36" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#0E7C86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"></rect><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"></path></svg>
-<h3 style="margin: 0; font-size: 20px; font-weight: 700; color: #0B1F3A">High-speed digital design</h3>
-<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A5666">FPGA and processor boards with DDR, PCIe and Ethernet. Stack-ups, impedance control and signal and power integrity, worked through before the first spin.</p>
-</article>
-<article style="background: #FFFFFF; border: 1px solid #DDE3EA; border-radius: 12px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
-<svg width="36" height="36" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#0E7C86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"></path></svg>
-<h3 style="margin: 0; font-size: 20px; font-weight: 700; color: #0B1F3A">Analogue &amp; power</h3>
-<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A5666">Low-noise analogue, filters, power supplies and distribution, de-rated and worst-case analysed.</p>
-</article>
-<article style="background: #FFFFFF; border: 1px solid #DDE3EA; border-radius: 12px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
-<svg width="36" height="36" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#0E7C86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"></path><circle cx="12" cy="12" r="3"></circle></svg>
-<h3 style="margin: 0; font-size: 20px; font-weight: 700; color: #0B1F3A">Design reviews</h3>
-<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A5666">An independent pair of eyes on your schematic and layout before you commit to fabrication. Cheaper than a re-spin.</p>
-</article>
-<article style="background: #FFFFFF; border: 1px solid #DDE3EA; border-radius: 12px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
-<svg width="36" height="36" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#0E7C86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="6"></circle><path d="m21 21-6.5-6.5M10 7v3l2 2"></path></svg>
-<h3 style="margin: 0; font-size: 20px; font-weight: 700; color: #0B1F3A">Fault investigation</h3>
-<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A5666">Noisy, intermittent or failing hardware traced to root cause, with a fix you can document.</p>
-</article>
-<article style="background: #FFFFFF; border: 1px solid #DDE3EA; border-radius: 12px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
-<svg width="36" height="36" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#0E7C86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>
-<h3 style="margin: 0; font-size: 20px; font-weight: 700; color: #0B1F3A">Obsolescence assessments</h3>
-<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A5666">Level 1 reports with form, fit and function alternatives and lead times, at a fixed price.</p>
-</article>
-<article style="background: #FFFFFF; border: 1px solid #DDE3EA; border-radius: 12px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
-<svg width="36" height="36" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#0E7C86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11"></path><path d="m3 6 1 1 2-2M3 12l1 1 2-2M3 18l1 1 2-2"></path></svg>
-<h3 style="margin: 0; font-size: 20px; font-weight: 700; color: #0B1F3A">BOM health checks</h3>
-<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A5666">Lifecycle, stock and second-source status for every part on your bill of materials.</p>
-</article>
-<article style="background: #FFFFFF; border: 1px solid #DDE3EA; border-radius: 12px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
-<svg width="36" height="36" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#0E7C86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"></rect><path d="M9 7V4h6v3M3 13h18"></path></svg>
-<h3 style="margin: 0; font-size: 20px; font-weight: 700; color: #0B1F3A">Contract engineering</h3>
-<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A5666">We join your team for a programme phase, on-site or remote. Set up for outside-IR35 engagements.</p>
-</article>
-</div>
-</section>
-
-<section id="why" style="background: #FFFFFF; border-top: 1px solid #DDE3EA; border-bottom: 1px solid #DDE3EA">
-<div style="max-width: 1200px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 40px">
-<div style="display: flex; flex-direction: column; gap: 12px">
-<div style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: 0.08em; color: #0E7C86">WHY RAYSON</div>
-<h2 style="margin: 0; font-size: 40px; font-weight: 800; color: #0B1F3A; letter-spacing: -0.01em">Rigorous design, without the overhead</h2>
-</div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 40px">
-<div style="display: flex; flex-direction: column; gap: 10px; border-top: 3px solid #3DD6B0; padding-top: 20px">
-<h3 style="margin: 0; font-size: 20px; font-weight: 700; color: #0B1F3A">Rigour that travels</h3>
-<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A5666">Safety-critical programmes demand traceable requirements, reviews and documentation. You get the same discipline on an industrial controller or a medical device.</p>
-</div>
-<div style="display: flex; flex-direction: column; gap: 10px; border-top: 3px solid #3DD6B0; padding-top: 20px">
-<h3 style="margin: 0; font-size: 20px; font-weight: 700; color: #0B1F3A">Aiming to catch problems on paper</h3>
-<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A5666">Most board problems are designed in at schematic stage, so that’s where our reviews and analysis focus: every component de-rated to our policy and every design worst-case analysed on paper, not at bring-up.</p>
-</div>
-<div style="display: flex; flex-direction: column; gap: 10px; border-top: 3px solid #3DD6B0; padding-top: 20px">
-<h3 style="margin: 0; font-size: 20px; font-weight: 700; color: #0B1F3A">Straight answers</h3>
-<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A5666">Clear scope, honest estimates, and a fixed price where the scope allows it.</p>
-</div>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 12px; font-family: 'IBM Plex Mono', monospace; font-size: 14px; color: #0B1F3A">
-<span style="border: 1px solid #C9D3DE; border-radius: 6px; padding: 8px 14px">DO-254</span>
-<span style="border: 1px solid #C9D3DE; border-radius: 6px; padding: 8px 14px">DO-160</span>
-<span style="border: 1px solid #C9D3DE; border-radius: 6px; padding: 8px 14px">MIL-STD-461</span>
-<span style="border: 1px solid #C9D3DE; border-radius: 6px; padding: 8px 14px">MIL-STD-810</span>
-<span style="border: 1px solid #C9D3DE; border-radius: 6px; padding: 8px 14px">IPC-A-610 Class 3</span>
-<span style="border: 1px solid #C9D3DE; border-radius: 6px; padding: 8px 14px">Zuken</span>
-<span style="border: 1px solid #C9D3DE; border-radius: 6px; padding: 8px 14px">KiCad</span>
-<span style="border: 1px solid #C9D3DE; border-radius: 6px; padding: 8px 14px">Altium</span>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr)); gap: 20px">
+<article class="card"><h3>Drop-in compatible</h3><p>Your lifecycle, your review gates, your templates. No process training before we start adding value.</p></article>
+<article class="card"><h3>The paperwork to prove it</h3><p>A written design process, a component de-rating policy and a review record at every gate. You see the evidence trail, not a promise.</p></article>
+<article class="card"><h3>Cleared and ready</h3><p>SC-cleared lead engineer and a documented OFFICIAL-SENSITIVE handling procedure, so security paperwork doesn't hold up the programme.</p></article>
+<article class="card"><h3>Prime rigour, small-firm speed</h3><p>One accountable engineer and no account-manager layer, with a fixed price wherever the scope allows.</p></article>
 </div>
 </div>
 </section>
 
-<section id="about" style="max-width: 1200px; margin: 0 auto; padding: 96px 24px">
-<div style="max-width: 760px; display: flex; flex-direction: column; gap: 18px">
-<div style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: 0.08em; color: #0E7C86">ABOUT</div>
-<h2 style="margin: 0; font-size: 40px; font-weight: 800; color: #0B1F3A; letter-spacing: -0.01em">About Rayson Electronics</h2>
-<p style="margin: 0; font-size: 18px; line-height: 1.65; color: #33404F">Rayson Electronics designs, reviews and fixes circuit cards for high-reliability programmes. Our design process, de-rating policy and review checklists come from more than ten years of mixed-signal and high-speed work on safety- and mission-critical systems.</p>
-<p style="margin: 0; font-size: 18px; line-height: 1.65; color: #33404F">We bring that discipline to teams of every size, from established manufacturers to start-ups building their first product. We're based in County Durham and work across the UK.</p>
-<div style="margin-top: 12px; background: #FFFFFF; border: 1px solid #DDE3EA; border-left: 4px solid #3DD6B0; border-radius: 12px; padding: 24px 28px; display: flex; flex-direction: column; gap: 8px">
-<div style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: 0.08em; color: #0E7C86">LEAD ENGINEER</div>
-<h3 style="margin: 0; font-size: 20px; font-weight: 700; color: #0B1F3A">Jack Brown, MEng (First Class), University of York</h3>
-<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A5666">More than ten years designing mixed-signal and high-speed circuit cards for safety- and mission-critical programmes. SC-cleared.</p>
+<section id="services" style="background: #FFFFFF; border-top: 1px solid #DDE3EA; border-bottom: 1px solid #DDE3EA">
+<div class="wrap" style="padding-top: 88px; padding-bottom: 88px; display: flex; flex-direction: column; gap: 32px">
+<h2>Design, review and through-life support</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 16px">
+<div class="svc"><h3>Mixed-signal design</h3><p>Converter front ends, signal conditioning, precision references and clocking, with grounding and partitioning that keep noise where it belongs.</p></div>
+<div class="svc"><h3>High-speed digital design</h3><p>FPGA and processor boards with DDR, PCIe and Ethernet. Stack-ups, impedance control and signal and power integrity, worked through before the first spin.</p></div>
+<div class="svc"><h3>Analogue and power</h3><p>Low-noise analogue, filters, power supplies and distribution, de-rated and worst-case analysed.</p></div>
+<div class="svc"><h3>Design reviews</h3><p>A structured check of your schematic and layout before you commit to fabrication. Cheaper than a re-spin.</p></div>
+<div class="svc"><h3>Fault investigation</h3><p>Noisy, intermittent or failing hardware traced to root cause, with a fix you can document.</p></div>
+<div class="svc"><h3>Obsolescence assessments</h3><p>Level 1 reports with form, fit and function alternatives and lead times, at a fixed price.</p></div>
+<div class="svc"><h3>BOM health checks</h3><p>Lifecycle, stock and second-source status for every part on your bill of materials.</p></div>
+<div class="svc"><h3>Contract engineering</h3><p>We join your team for a programme phase, on-site or remote. Set up for outside-IR35 engagements.</p></div>
 </div>
 </div>
 </section>
 
-<section aria-label="Ways to work together" style="background: #0B1F3A; color: #FFFFFF">
-<div style="max-width: 1200px; margin: 0 auto; padding: 80px 24px; display: flex; flex-direction: column; gap: 36px">
-<h2 style="margin: 0; font-size: 34px; font-weight: 800; letter-spacing: -0.01em">Ways to work together</h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 20px">
-<div style="background: #13294A; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-size: 18px; font-weight: 700; color: #3DD6B0">Contract design</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #C9D6E4">On-site, hybrid or remote, joining your team for a programme phase. Set up for outside-IR35 engagements.</p></div>
-<div style="background: #13294A; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-size: 18px; font-weight: 700; color: #3DD6B0">Fixed-scope packages</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #C9D6E4">A defined board, circuit block or analysis delivered to an agreed spec and price.</p></div>
-<div style="background: #13294A; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-size: 18px; font-weight: 700; color: #3DD6B0">Design reviews</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #C9D6E4">Independent schematic and layout review before you commit to fabrication.</p></div>
-<div style="background: #13294A; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-size: 18px; font-weight: 700; color: #3DD6B0">Investigation</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #C9D6E4">Root-cause analysis of failing, noisy or unreliable hardware.</p></div>
+<section id="how">
+<div class="wrap" style="padding-top: 88px; padding-bottom: 88px; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 14px; max-width: 760px">
+<h2>Five gates you already know</h2>
+<p class="lead">Our circuit card design process has seven phases and five review gates, with a recorded baseline at each one and a mapping to DO-254. Prototypes join it through a Promotion Gate, so nothing quietly becomes a product.</p>
+</div>
+<ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 12px">
+<li class="gate"><b>RR</b><strong>Requirements Review</strong><span>Every requirement traced to how it will be verified.</span></li>
+<li class="gate"><b>PDR</b><strong>Preliminary Design Review</strong><span>Architecture, parts and de-rating approach agreed.</span></li>
+<li class="gate"><b>CDR</b><strong>Critical Design Review</strong><span>Schematic, layout and worst-case analysis reviewed before any hardware is built.</span></li>
+<li class="gate"><b>TRR</b><strong>Test Readiness Review</strong><span>Bring-up records and test procedures ready.</span></li>
+<li class="gate"><b>PRR</b><strong>Production Readiness Review</strong><span>Configuration index and data pack released for production.</span></li>
+</ol>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; font-size: 14px; color: #0B1F3A; align-items: center">
+<span style="font-weight: 600; margin-right: 6px">Sectors</span>
+<span class="chip">Civil and military aerospace</span><span class="chip">Defence</span><span class="chip">Safety- and mission-critical systems</span><span class="chip">Medical devices</span><span class="chip">Industrial control</span>
 </div>
 </div>
 </section>
 
-<section id="contact" style="max-width: 1200px; margin: 0 auto; padding: 96px 24px; display: flex; flex-wrap: wrap; gap: 56px">
+<section id="about" style="background: #FFFFFF; border-top: 1px solid #DDE3EA">
+<div class="wrap" style="padding-top: 88px; padding-bottom: 88px; display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start">
+<div style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<h2>About Rayson Electronics</h2>
+<p class="lead">Rayson Electronics designs, reviews and fixes circuit cards for high-reliability programmes. Our process and review checklists come from more than ten years inside Tier 1 defence and aerospace engineering.</p>
+<p class="lead">We bring the same discipline to teams of every size, from primes to start-ups building their first product. We're based in County Durham and work across the UK.</p>
+</div>
+<div style="flex: 1 1 340px; min-width: 0; background: #F5F7FA; border: 1px solid #DDE3EA; border-radius: 12px; padding: 26px; display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 14px; font-weight: 600; color: #0E7C86">Lead Engineer</div>
+<h3 style="margin: 0; font-size: 20px; font-weight: 700; color: #0B1F3A">Jack Brown</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A5666">MEng (First Class), University of York. More than ten years designing mixed-signal and high-speed circuit cards for safety- and mission-critical programmes. SC-cleared.</p>
+</div>
+</div>
+</section>
+
+<section id="contact" style="background: #0B1F3A; color: #FFFFFF">
+<div class="wrap" style="padding-top: 88px; padding-bottom: 88px; display: flex; flex-wrap: wrap; gap: 48px">
 <div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
-<div style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: 0.08em; color: #0E7C86">CONTACT</div>
-<h2 style="margin: 0; font-size: 40px; font-weight: 800; color: #0B1F3A; letter-spacing: -0.01em">Tell us what you're building.</h2>
-<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #33404F">Have a board that needs designing, reviewing or rescuing? Send a few lines and we'll come back within one working day.</p>
-<div style="display: flex; flex-direction: column; gap: 8px; font-size: 16px; color: #33404F; margin-top: 8px">
-<a href="mailto:info@raysonelectronics.co.uk" style="padding: 6px 0">info@raysonelectronics.co.uk</a>
-<a href="tel:+447950730154" style="padding: 6px 0">07950 730154</a>
+<h2 style="color: #FFFFFF">Tell us what you're building.</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #C9D6E4">Have a board that needs designing, reviewing or rescuing? Send a few lines and we'll come back within one working day.</p>
+<div style="display: flex; flex-direction: column; gap: 6px; font-size: 16px">
+<a href="mailto:info@raysonelectronics.co.uk" style="color: #3DD6B0; padding: 6px 0">info@raysonelectronics.co.uk</a>
+<a href="tel:+447950730154" style="color: #3DD6B0; padding: 6px 0">07950 730154</a>
+<a href="https://www.linkedin.com/company/rayson-electronics-ltd/" style="color: #3DD6B0; padding: 6px 0">Follow us on LinkedIn</a>
 </div>
 </div>
-<form id="enquiry" action="https://api.web3forms.com/submit" method="POST" aria-label="Project enquiry" style="flex: 1 1 420px; min-width: 0; background: #FFFFFF; border: 1px solid #DDE3EA; border-radius: 14px; padding: 32px; display: flex; flex-direction: column; gap: 18px; box-sizing: border-box">
+<form id="enquiry" action="https://api.web3forms.com/submit" method="POST" aria-label="Project enquiry" style="flex: 1 1 420px; min-width: 0; background: #FFFFFF; color: #1F2328; border-radius: 14px; padding: 28px; display: flex; flex-direction: column; gap: 16px; box-sizing: border-box">
 <!-- Web3Forms access key (public by design; set the 30-day retention in the Web3Forms form settings) -->
 <input type="hidden" name="access_key" value="23edaf54-f1b2-4ced-8ed1-f0635afd90f3">
 <input type="hidden" name="subject" value="New enquiry from raysonelectronics.co.uk">
 <input type="hidden" name="from_name" value="Rayson Electronics website">
 <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="display: none">
-<div style="display: flex; flex-direction: column; gap: 6px"><label for="nm" style="font-size: 14px; font-weight: 600; color: #0B1F3A">Name</label><input id="nm" name="name" type="text" autocomplete="name" required style="font: inherit; font-size: 16px; padding: 12px 14px; border: 1px solid #B8C3CF; border-radius: 8px"></div>
-<div style="display: flex; flex-direction: column; gap: 6px"><label for="em" style="font-size: 14px; font-weight: 600; color: #0B1F3A">Work email</label><input id="em" name="email" type="email" autocomplete="email" required style="font: inherit; font-size: 16px; padding: 12px 14px; border: 1px solid #B8C3CF; border-radius: 8px"></div>
-<div style="display: flex; flex-direction: column; gap: 6px"><label for="co" style="font-size: 14px; font-weight: 600; color: #0B1F3A">Company</label><input id="co" name="company" type="text" autocomplete="organization" style="font: inherit; font-size: 16px; padding: 12px 14px; border: 1px solid #B8C3CF; border-radius: 8px"></div>
-<div style="display: flex; flex-direction: column; gap: 6px"><label for="msg" style="font-size: 14px; font-weight: 600; color: #0B1F3A">About the project</label><textarea id="msg" name="message" rows="5" required style="font: inherit; font-size: 16px; padding: 12px 14px; border: 1px solid #B8C3CF; border-radius: 8px; resize: vertical"></textarea></div>
+<div class="field"><label for="nm">Name</label><input id="nm" name="name" type="text" autocomplete="name" required></div>
+<div class="field"><label for="em">Work email</label><input id="em" name="email" type="email" autocomplete="email" required></div>
+<div class="field"><label for="co">Company</label><input id="co" name="company" type="text" autocomplete="organization"></div>
+<div class="field"><label for="msg">About the project</label><textarea id="msg" name="message" rows="4" required style="resize: vertical"></textarea></div>
 <button type="submit" style="align-self: flex-start; background: #0B1F3A; color: #FFFFFF; border: 0; font: inherit; font-size: 16px; font-weight: 700; padding: 14px 26px; border-radius: 8px; cursor: pointer">Send enquiry</button>
 <p style="margin: 0; font-size: 14px; line-height: 1.5; color: #4A5666">We use your details only to reply to your enquiry. See our <a href="privacy.html">privacy notice</a>.</p>
 <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
 </form>
+</div>
 </section>
 </main>
 
 <footer style="background: #FFFFFF; border-top: 1px solid #DDE3EA">
-<div style="max-width: 1200px; margin: 0 auto; padding: 32px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-size: 14px; color: #4A5666">
+<div class="wrap" style="padding-top: 28px; padding-bottom: 28px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px; color: #4A5666">
 <span>Rayson Electronics Ltd · Registered in England &amp; Wales No. 17528309 · Registered office: Pandle House, 70 Grange Road East, Wirral, CH41 5FE · VAT No. GB534802889</span>
-<span><a href="privacy.html">Privacy notice</a> · © 2026 Rayson Electronics Ltd</span>
+<span><a href="privacy.html">Privacy notice</a> · <a href="https://www.linkedin.com/company/rayson-electronics-ltd/">LinkedIn</a> · © 2026 Rayson Electronics Ltd</span>
 </div>
 </footer>
 
-</div>
 <script>
 (function () {
   var form = document.getElementById('enquiry');
