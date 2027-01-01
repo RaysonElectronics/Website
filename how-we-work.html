@@ -66,9 +66,15 @@
 <article class="card"><h3>De-rated by policy</h3><p>Every component is checked against our de-rating policy (RE-POL-0001), with separate limits for defence, aerospace, space and medical work and extra rules for safety-critical circuits.</p></article>
 <article class="card"><h3>Self-checked, then reviewed</h3><p>Each schematic passes a documented self-check before review. Independent review is by an engineer who did not author the item, agreed per contract.</p></article>
 <article class="card"><h3>No build before review</h3><p>No hardware is ordered before the Critical Design Review, or the combined review on the Rapid route, without written agreement.</p></article>
-<article class="card"><h3>Controlled from the first baseline</h3><p>Each gate fixes a baseline. After that, changes go through change control and the configuration index is kept up to date.</p></article>
+<article class="card"><h3>Controlled from the first baseline</h3><p>Each gate fixes a baseline. After that, every change goes through an ECR (engineering change request) and ECO (engineering change order) under RE-PRO-0001, and the configuration index is kept up to date.</p></article>
+<article class="card"><h3>Worst-case analysed</h3><p>Every circuit on a Formal route board is analysed at both temperature extremes, with end-of-life drift and every tolerance at its unhelpful end (RE-POL-0015).</p></article>
+<article class="card"><h3>Parts you can still buy</h3><p>Parts come from an approved parts list, checked for lifecycle and counterfeit risk, and kept under an obsolescence watch (RE-POL-0016).</p></article>
+<article class="card"><h3>Laid out for manufacture and test</h3><p>Every layout passes a DFM (design for manufacture) and DFT (design for test) checklist before the data pack goes to the fabricator (RE-POL-0017).</p></article>
+<article class="card"><h3>Analysed where it matters</h3><p>Written triggers decide when signal integrity, power integrity and thermal analysis are mandatory, so nobody skips it by accident (RE-POL-0018).</p></article>
+<article class="card"><h3>EMC designed in</h3><p>Return paths, interface filtering and switching loops are controlled at board level under a written EMC control plan (RE-POL-0019).</p></article>
+<article class="card"><h3>Reliability when contracted</h3><p>Failure-rate predictions to MIL-HDBK-217F, FIDES or IEC 61709, whichever your programme uses (RE-POL-0020).</p></article>
+<article class="card"><h3>Libraries and bench under control</h3><p>CAD library parts are checked before use, the bench runs an ESD (electrostatic discharge) control programme to EN 61340-5-1, and environmental qualification is planned (RE-POL-0021).</p></article>
 <article class="card"><h3>Built to a stated class</h3><p>Production hardware is built to IPC-A-610 Class 3 by default, prototypes to Class 2, unless your contract says otherwise.</p></article>
-<article class="card"><h3>Records kept</h3><p>Design records are kept for ten years, so the evidence is there when you need it.</p></article>
 </div>
 </div></section>
 
